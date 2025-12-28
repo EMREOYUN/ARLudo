@@ -1,0 +1,2 @@
+C:\Users\EMREOYUN\Ada410_TeamProject\Ada410_TeamProject\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+C:\Users\EMREOYUN\Ada410_TeamProject\Ada410_TeamProject\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt
